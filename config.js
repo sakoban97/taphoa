@@ -13,4 +13,4 @@ window.FB_CONFIG = {
 };
 
 /* Bước 7: dán Mã tài khoản (UID) của chủ ứng dụng — ứng dụng hiện UID sau khi bạn đăng nhập lần đầu */
-window.OWNER_UID = "";
+window.OWNER_UID = "LinnrsihPLdusST5mPqn8UmjRy83";
